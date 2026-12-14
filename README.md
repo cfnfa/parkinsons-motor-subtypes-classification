@@ -29,6 +29,9 @@ The Jupyter Notebook contains the complete Machine Learning pipeline, including:
 
 Feature selection experiments also demonstrated that comparable predictive performance could be maintained using only 20 features.
 
+<img width="1189" height="490" alt="image" src="https://github.com/user-attachments/assets/ddfb2207-4241-40be-9f4e-a8862fe4897d" />
+
+
 ## Technologies
 
 Python · Pandas · NumPy · Scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn
